@@ -12132,3 +12132,17 @@
 [2026-12-02T08:17:23]   gold: 3641.699951171875
 [2026-12-02T08:17:23]   brent: 93.12000274658203
 [2026-12-02T08:17:23] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json
+[2026-12-03T12:37:24] Fetching live rates…
+[2026-12-03T12:37:26]   USD/INR: 92.95999908447266
+[2026-12-03T12:37:26]   NSE: FAILED (HTTP Error 403: Forbidden)
+[2026-12-03T12:37:26]   us10y: 5.076000213623047
+[2026-12-03T12:37:27]   gold: 3772.60009765625
+[2026-12-03T12:37:27]   brent: 91.20999908447266
+[2026-12-03T12:37:27] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json
+[2026-12-03T12:56:12] Fetching live rates…
+[2026-12-03T12:56:13]   USD/INR: 92.95999908447266
+[2026-12-03T12:56:13]   NSE: FAILED (HTTP Error 403: Forbidden)
+[2026-12-03T12:56:14]   us10y: 5.076000213623047
+[2026-12-03T12:56:14]   gold: 3777.699951171875
+[2026-12-03T12:56:14]   brent: 91.05999755859375
+[2026-12-03T12:56:14] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json

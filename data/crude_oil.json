@@ -43,7 +43,7 @@
     {
       "fy": "2026-27",
       "month": "Dec",
-      "price": 96.87
+      "price": 97.62
     }
   ],
   "brent_daily": [
@@ -5505,15 +5505,19 @@
     },
     {
       "date": "2026-12-02",
-      "price": 92.97000122070312
+      "price": 95.33000183105469
+    },
+    {
+      "date": "2026-12-03",
+      "price": 91.20999908447266
     }
   ],
   "latest": {
-    "date": "2026-12-01",
-    "price": 96.87,
+    "date": "2026-12-02",
+    "price": 98.37,
     "unit": "USD/bbl"
   },
-  "generatedAt": "2026-12-02T07:59:52.563858Z",
+  "generatedAt": "2026-12-03T12:37:50.922029Z",
   "source": "PPAC (ppac.gov.in) + Yahoo Finance (BZ=F)",
   "metadata": {
     "name": "Crude Oil Indian Basket",

@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-04T19:21:38.223434Z",
+  "generatedAt": "2026-12-08T00:09:05.182638Z",
   "rates": {
     "usdinr": {
-      "price": 92.95999908447266,
-      "prevClose": 92.98590087890625,
+      "price": 92.715,
+      "prevClose": 92.25,
       "time": null,
       "state": "live",
       "name": "USD/INR (offshore)",
       "source": "Yahoo Finance USDINR=X (live forex)"
     },
     "nifty": {
-      "price": 25698.9,
-      "prevClose": 25648.5,
+      "price": 25921.2,
+      "prevClose": 25698.9,
       "time": null,
       "state": "live",
       "name": "NIFTY 50",
       "source": "NSE India"
     },
     "bank": {
-      "price": 64118.75,
-      "prevClose": 63275.7,
+      "price": 64265.6,
+      "prevClose": 64118.75,
       "time": null,
       "state": "live",
       "name": "NIFTY BANK",
       "source": "NSE India"
     },
     "vix": {
-      "price": 15.02,
-      "prevClose": 15.31,
+      "price": 14.96,
+      "prevClose": 15.06,
       "time": null,
       "state": "live",
       "name": "INDIA VIX",
       "source": "NSE India"
     },
     "us10y": {
-      "price": 5.015999794006348,
-      "prevClose": 5.076000213623047,
-      "time": 1796364000000,
+      "price": 5.004000186920166,
+      "prevClose": 5.021999835968018,
+      "time": 1796623200000,
       "state": "live",
       "name": "CBOE Interest Rate 10 Year T No",
       "source": "Yahoo Finance (via yfinance)"
     },
     "gold": {
-      "price": 3809.39990234375,
-      "prevClose": 3770.89990234375,
-      "time": 1796360400000,
+      "price": 3803.5,
+      "prevClose": 3783.300048828125,
+      "time": 1796619600000,
       "state": "live",
       "name": "Gold Feb 27",
       "source": "Yahoo Finance (via yfinance)"
     },
     "brent": {
-      "price": 91.7699966430664,
-      "prevClose": 92.94000244140625,
-      "time": 1796360400000,
+      "price": 89.4000015258789,
+      "prevClose": 91.62999725341797,
+      "time": 1796619600000,
       "state": "live",
       "name": "Brent Crude Oil Last Day Financ",
       "source": "Yahoo Finance (via yfinance)"

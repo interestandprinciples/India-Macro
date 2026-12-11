@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-10T01:12:03.134693Z",
+  "generatedAt": "2026-12-11T03:44:57.865520Z",
   "rates": {
     "usdinr": {
-      "price": 92.427001953125,
-      "prevClose": 92.54229736328125,
+      "price": 92.73500061035156,
+      "prevClose": 92.49759674072266,
       "time": null,
       "state": "live",
       "name": "USD/INR (offshore)",
       "source": "Yahoo Finance USDINR=X (live forex)"
     },
     "nifty": {
-      "price": 25963.35,
-      "prevClose": 25935.35,
+      "price": 25590.35,
+      "prevClose": 25719.45,
       "time": null,
       "state": "live",
       "name": "NIFTY 50",
       "source": "NSE India"
     },
     "bank": {
-      "price": 64295.95,
-      "prevClose": 64155.65,
+      "price": 63536.35,
+      "prevClose": 63869.55,
       "time": null,
       "state": "live",
       "name": "NIFTY BANK",
       "source": "NSE India"
     },
     "vix": {
-      "price": 14.45,
-      "prevClose": 14.43,
+      "price": 14.52,
+      "prevClose": 14.52,
       "time": null,
       "state": "live",
       "name": "INDIA VIX",
       "source": "NSE India"
     },
     "us10y": {
-      "price": 4.936999797821045,
-      "prevClose": 5.004000186920166,
-      "time": 1796796000000,
+      "price": 4.928999900817871,
+      "prevClose": 4.936999797821045,
+      "time": 1796882400000,
       "state": "live",
       "name": "10-Year Bond",
       "source": "Yahoo Finance (via yfinance)"
     },
     "gold": {
-      "price": 3830.699951171875,
-      "prevClose": 3797.10009765625,
-      "time": 1796792400000,
+      "price": 3674.0,
+      "prevClose": 3801.800048828125,
+      "time": 1796878800000,
       "state": "live",
       "name": "Gold Feb 27",
       "source": "Yahoo Finance (via yfinance)"
     },
     "brent": {
-      "price": 88.01000213623047,
-      "prevClose": 90.75,
-      "time": 1796792400000,
+      "price": 88.4800033569336,
+      "prevClose": 89.69999694824219,
+      "time": 1796878800000,
       "state": "live",
       "name": "Brent Crude Oil Last Day Financ",
       "source": "Yahoo Finance (via yfinance)"

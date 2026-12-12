@@ -12236,3 +12236,10 @@
 [2026-12-11T03:44:59]   gold: 3674.0
 [2026-12-11T03:44:59]   brent: 88.4800033569336
 [2026-12-11T03:44:59] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json
+[2026-12-12T03:40:25] Fetching live rates…
+[2026-12-12T03:40:26]   USD/INR: 92.41999816894531
+[2026-12-12T03:40:26]   NSE: FAILED (HTTP Error 403: Forbidden)
+[2026-12-12T03:40:26]   us10y: 4.883000373840332
+[2026-12-12T03:40:27]   gold: 3753.39990234375
+[2026-12-12T03:40:27]   brent: 82.73999786376953
+[2026-12-12T03:40:27] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json

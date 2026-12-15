@@ -1,45 +1,60 @@
 {
-  "generatedAt": "2026-12-12T03:40:25.924748Z",
+  "generatedAt": "2026-12-15T07:57:43.097746Z",
   "rates": {
     "usdinr": {
-      "price": 92.41999816894531,
-      "prevClose": 92.74600219726562,
+      "price": 92.11000061035156,
+      "prevClose": 92.38099670410156,
       "time": null,
       "state": "live",
       "name": "USD/INR (offshore)",
       "source": "Yahoo Finance USDINR=X (live forex)"
     },
     "nifty": {
-      "error": "HTTP Error 403: Forbidden"
+      "price": 25986.55,
+      "prevClose": 25931.5,
+      "time": null,
+      "state": "live",
+      "name": "NIFTY 50",
+      "source": "NSE India"
     },
     "bank": {
-      "error": "HTTP Error 403: Forbidden"
+      "price": 64271.75,
+      "prevClose": 64391.65,
+      "time": null,
+      "state": "live",
+      "name": "NIFTY BANK",
+      "source": "NSE India"
     },
     "vix": {
-      "error": "HTTP Error 403: Forbidden"
+      "price": 14.37,
+      "prevClose": 14.97,
+      "time": null,
+      "state": "live",
+      "name": "INDIA VIX",
+      "source": "NSE India"
     },
     "us10y": {
-      "price": 4.883000373840332,
-      "prevClose": 4.928999900817871,
-      "time": 1796968800000,
+      "price": 4.859000205993652,
+      "prevClose": 4.882999897003174,
+      "time": 1797228000000,
       "state": "live",
-      "name": "^TNX",
+      "name": "10-Year Bond",
       "source": "Yahoo Finance (via yfinance)"
     },
     "gold": {
-      "price": 3753.39990234375,
-      "prevClose": 3745.800048828125,
-      "time": 1796965200000,
+      "price": 3733.10009765625,
+      "prevClose": 3689.60009765625,
+      "time": 1797310800000,
       "state": "live",
-      "name": "GC=F",
+      "name": "Gold Feb 27",
       "source": "Yahoo Finance (via yfinance)"
     },
     "brent": {
-      "price": 82.73999786376953,
-      "prevClose": 90.18000030517578,
-      "time": 1796965200000,
+      "price": 84.91000366210938,
+      "prevClose": 84.77999877929688,
+      "time": 1797310800000,
       "state": "live",
-      "name": "BZ=F",
+      "name": "Brent Crude Oil Last Day Financ",
       "source": "Yahoo Finance (via yfinance)"
     }
   }

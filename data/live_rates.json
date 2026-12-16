@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-15T07:57:43.097746Z",
+  "generatedAt": "2026-12-16T05:03:04.475924Z",
   "rates": {
     "usdinr": {
-      "price": 92.11000061035156,
-      "prevClose": 92.38099670410156,
+      "price": 92.0374984741211,
+      "prevClose": 92.18289947509766,
       "time": null,
       "state": "live",
       "name": "USD/INR (offshore)",
       "source": "Yahoo Finance USDINR=X (live forex)"
     },
     "nifty": {
-      "price": 25986.55,
-      "prevClose": 25931.5,
+      "price": 25784.25,
+      "prevClose": 25900.6,
       "time": null,
       "state": "live",
       "name": "NIFTY 50",
       "source": "NSE India"
     },
     "bank": {
-      "price": 64271.75,
-      "prevClose": 64391.65,
+      "price": 63440.0,
+      "prevClose": 64081.75,
       "time": null,
       "state": "live",
       "name": "NIFTY BANK",
       "source": "NSE India"
     },
     "vix": {
-      "price": 14.37,
-      "prevClose": 14.97,
+      "price": 14.65,
+      "prevClose": 14.25,
       "time": null,
       "state": "live",
       "name": "INDIA VIX",
       "source": "NSE India"
     },
     "us10y": {
-      "price": 4.859000205993652,
-      "prevClose": 4.882999897003174,
-      "time": 1797228000000,
+      "price": 4.8389997482299805,
+      "prevClose": 4.859000205993652,
+      "time": 1797314400000,
       "state": "live",
       "name": "10-Year Bond",
       "source": "Yahoo Finance (via yfinance)"
     },
     "gold": {
-      "price": 3733.10009765625,
+      "price": 3738.10009765625,
       "prevClose": 3689.60009765625,
       "time": 1797310800000,
       "state": "live",
@@ -50,7 +50,7 @@
       "source": "Yahoo Finance (via yfinance)"
     },
     "brent": {
-      "price": 84.91000366210938,
+      "price": 83.16999816894531,
       "prevClose": 84.77999877929688,
       "time": 1797310800000,
       "state": "live",

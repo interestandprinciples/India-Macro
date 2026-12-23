@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-22T17:50:58.240849Z",
+  "generatedAt": "2026-12-23T17:35:20.371073Z",
   "rates": {
     "usdinr": {
-      "price": 92.77999877929688,
-      "prevClose": 92.3030014038086,
+      "price": 92.83499908447266,
+      "prevClose": 92.37640380859375,
       "time": null,
       "state": "live",
       "name": "USD/INR (offshore)",
       "source": "Yahoo Finance USDINR=X (live forex)"
     },
     "nifty": {
-      "price": 25465.2,
-      "prevClose": 25562.55,
+      "price": 25526.0,
+      "prevClose": 25465.2,
       "time": null,
       "state": "live",
       "name": "NIFTY 50",
       "source": "NSE India"
     },
     "bank": {
-      "price": 62739.0,
-      "prevClose": 62906.95,
+      "price": 62990.5,
+      "prevClose": 62739.0,
       "time": null,
       "state": "live",
       "name": "NIFTY BANK",
       "source": "NSE India"
     },
     "vix": {
-      "price": 13.34,
-      "prevClose": 13.62,
+      "price": 13.07,
+      "prevClose": 13.38,
       "time": null,
       "state": "live",
       "name": "INDIA VIX",
       "source": "NSE India"
     },
     "us10y": {
-      "price": 5.011000156402588,
+      "price": 5.0279998779296875,
       "prevClose": 5.010000228881836,
-      "time": 1797919200000,
+      "time": 1798005600000,
       "state": "live",
       "name": "10-Year Bond",
       "source": "Yahoo Finance (via yfinance)"
     },
     "gold": {
-      "price": 3603.699951171875,
-      "prevClose": 3635.89990234375,
-      "time": 1797915600000,
+      "price": 3617.89990234375,
+      "prevClose": 3607.300048828125,
+      "time": 1798002000000,
       "state": "live",
       "name": "Gold Feb 27",
       "source": "Yahoo Finance (via yfinance)"
     },
     "brent": {
-      "price": 91.25,
-      "prevClose": 90.61000061035156,
-      "time": 1797915600000,
+      "price": 88.66999816894531,
+      "prevClose": 93.9000015258789,
+      "time": 1798002000000,
       "state": "live",
       "name": "Brent Crude Oil Last Day Financ",
       "source": "Yahoo Finance (via yfinance)"

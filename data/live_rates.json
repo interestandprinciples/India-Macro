@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T17:32:27.078478Z",
+  "generatedAt": "2026-12-28T21:07:32.189246Z",
   "rates": {
     "usdinr": {
-      "price": 92.93000030517578,
+      "price": 93.4800033569336,
       "prevClose": 92.8489990234375,
       "time": null,
       "state": "live",
@@ -10,49 +10,49 @@
       "source": "Yahoo Finance USDINR=X (live forex)"
     },
     "nifty": {
-      "price": 25280.4,
-      "prevClose": 25526.0,
+      "price": 25390.65,
+      "prevClose": 25280.4,
       "time": null,
       "state": "live",
       "name": "NIFTY 50",
       "source": "NSE India"
     },
     "bank": {
-      "price": 62977.1,
-      "prevClose": 62990.5,
+      "price": 63391.75,
+      "prevClose": 62977.1,
       "time": null,
       "state": "live",
       "name": "NIFTY BANK",
       "source": "NSE India"
     },
     "vix": {
-      "price": 12.66,
-      "prevClose": 13.07,
+      "price": 12.95,
+      "prevClose": 12.66,
       "time": null,
       "state": "live",
       "name": "INDIA VIX",
       "source": "NSE India"
     },
     "us10y": {
-      "price": 5.0279998779296875,
+      "price": 5.0360002517700195,
       "prevClose": 5.0279998779296875,
-      "time": 1798092000000,
+      "time": 1798437600000,
       "state": "live",
       "name": "10-Year Bond",
       "source": "Yahoo Finance (via yfinance)"
     },
     "gold": {
-      "price": 3646.699951171875,
-      "prevClose": 3618.60009765625,
-      "time": 1798088400000,
+      "price": 3606.5,
+      "prevClose": 3646.699951171875,
+      "time": 1798434000000,
       "state": "live",
       "name": "Gold Feb 27",
       "source": "Yahoo Finance (via yfinance)"
     },
     "brent": {
-      "price": 90.80000305175781,
-      "prevClose": 90.6500015258789,
-      "time": 1798088400000,
+      "price": 88.19999694824219,
+      "prevClose": 90.80000305175781,
+      "time": 1798434000000,
       "state": "live",
       "name": "Brent Crude Oil Last Day Financ",
       "source": "Yahoo Finance (via yfinance)"

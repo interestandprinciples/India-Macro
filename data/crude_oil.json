@@ -5573,7 +5573,11 @@
     },
     {
       "date": "2026-12-28",
-      "price": 88.25
+      "price": 90.1500015258789
+    },
+    {
+      "date": "2026-12-29",
+      "price": 87.55999755859375
     }
   ],
   "latest": {
@@ -5581,7 +5585,7 @@
     "price": 88.29,
     "unit": "USD/bbl"
   },
-  "generatedAt": "2026-12-28T20:50:21.413364Z",
+  "generatedAt": "2026-12-29T18:01:06.162950Z",
   "source": "PPAC (ppac.gov.in) + Yahoo Finance (BZ=F)",
   "metadata": {
     "name": "Crude Oil Indian Basket",

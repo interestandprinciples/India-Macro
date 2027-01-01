@@ -12441,3 +12441,21 @@
 [2026-12-30T17:58:40]   gold: FAILED (no history)
 [2026-12-30T17:58:40]   brent: FAILED (no history)
 [2026-12-30T17:58:40] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json
+[2027-01-01T18:12:51] Fetching live rates…
+[2027-01-01T18:12:52]   USD/INR: 93.55500030517578
+[2027-01-01T18:12:52]   nifty: 25275.5
+[2027-01-01T18:12:52]   bank: 62838.0
+[2027-01-01T18:12:52]   vix: 13.28
+[2027-01-01T18:12:53]   us10y: 5.199999809265137
+[2027-01-01T18:12:53]   gold: FAILED (no history)
+[2027-01-01T18:12:53]   brent: FAILED (no history)
+[2027-01-01T18:12:53] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json
+[2027-01-01T18:31:28] Fetching live rates…
+[2027-01-01T18:31:29]   USD/INR: 93.55500030517578
+[2027-01-01T18:31:29]   nifty: 25275.5
+[2027-01-01T18:31:29]   bank: 62838.0
+[2027-01-01T18:31:29]   vix: 13.28
+[2027-01-01T18:31:29]   us10y: 5.199999809265137
+[2027-01-01T18:31:29]   gold: FAILED (no history)
+[2027-01-01T18:31:29]   brent: FAILED (no history)
+[2027-01-01T18:31:29] Wrote /home/runner/work/India-Macro/India-Macro/data/live_rates.json
